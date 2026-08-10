@@ -10,6 +10,12 @@ test('contains exactly three approved preset demos', () => {
   ]);
 });
 
+test('page sets a strict GitHub Pages CSP and no-referrer policy', async () => {
+  const html = await readFile(new URL('../src/index.html', import.meta.url), 'utf8');
+  assert.match(html, /<meta http-equiv=["']Content-Security-Policy["'] content=["'][^"']*default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'["']>/);
+  assert.match(html, /<meta name=["']referrer["'] content=["']no-referrer["']>/);
+});
+
 test('every demo is explicitly static and contains verification evidence', () => {
   assert.match(data.disclosure, /静态演示/);
   for (const demo of data.demos) {
