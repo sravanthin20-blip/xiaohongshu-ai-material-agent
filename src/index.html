@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="AI 素材采集 Agent 的公开静态演示">
+    <title>AI 素材采集 Agent｜公开静态演示</title>
+  </head>
+  <body>
+    <header id="overview">
+      <p>公开静态演示</p>
+      <h1>AI 素材采集 Agent</h1>
+      <p>本页面为公开静态演示，不连接真实 Agent、API 或私有数据。</p>
+      <p>演示仅使用三组脱敏预设任务，展示可复核的采集流程与输出结构。</p>
+    </header>
+
+    <main>
+      <section id="evidence" aria-labelledby="evidence-title">
+        <h2 id="evidence-title">真实任务回放</h2>
+        <p>以下是已脱敏的批次回放证据：步骤、校验状态和示例记录均为演示数据。</p>
+        <ol>
+          <li>选择固定主题并载入演示任务。</li>
+          <li>按既定规则整理候选笔记与账号。</li>
+          <li>生成结构化笔记记录与本批统计。</li>
+          <li>完成 NOTE_RECORD_OK 校验并保留回放结果。</li>
+        </ol>
+      </section>
+
+      <section id="demo" aria-labelledby="demo-title">
+        <h2 id="demo-title">模拟体验</h2>
+        <p>仅可选择以下三个预设关键词；不会提交表单、登录、授权或上传任何内容。</p>
+        <div aria-label="预设演示任务">
+          <button type="button" data-demo-id="demo-001">AI 工作提效</button>
+          <button type="button" data-demo-id="demo-002">AI 工作流搭建</button>
+          <button type="button" data-demo-id="demo-003">AI 内容获客</button>
+        </div>
+        <p>当前展示：静态回放说明。启用 JavaScript 后可在本地切换预设任务。</p>
+      </section>
+
+      <section id="sample" aria-labelledby="sample-title">
+        <h2 id="sample-title">Markdown 样例</h2>
+        <pre><code>笔记内容：demo-001
+笔记ID：demo-001
+校验：NOTE_RECORD_OK</code></pre>
+        <p>示例中的标识和数量均为脱敏演示值。</p>
+      </section>
+
+      <section id="standards" aria-labelledby="standards-title">
+        <h2 id="standards-title">功能规范</h2>
+        <ul>
+          <li>只提供三个固定预设关键词，不提供自由输入。</li>
+          <li>每个演示任务至少包含四个回放步骤和可验证结果。</li>
+          <li>页面核心规则直接写入 HTML，关闭 JavaScript 仍可阅读。</li>
+        </ul>
+      </section>
+
+      <section id="boundaries" aria-labelledby="boundaries-title">
+        <h2 id="boundaries-title">能力边界</h2>
+        <p>不连接 Hermes、飞书、小红书、社媒助手、Obsidian 或任何私有 API。</p>
+        <p>不访问真实素材库、日志、截图、岗位信息、Profile 或个人身份数据。</p>
+      </section>
+
+      <section id="safety" aria-labelledby="safety-title">
+        <h2 id="safety-title">安全说明</h2>
+        <p>本页面不会收集 Cookie、Token、平台 ID 或用户输入，也不会向任何服务发送请求。</p>
+        <p>所有记录均为仓库内的脱敏演示数据，仅用于公开展示。</p>
+      </section>
+    </main>
+
+    <noscript>
+      <p>预设任务切换需要 JavaScript；本页已直接提供 Agent 的功能、规范与能力边界。</p>
+    </noscript>
+  </body>
+</html>

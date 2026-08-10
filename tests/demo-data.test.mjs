@@ -19,3 +19,12 @@ test('every demo is explicitly static and contains verification evidence', () =>
     assert.match(demo.markdownSample, /笔记ID：demo-/);
   }
 });
+
+test('page exposes all required sections and safety disclosure', async () => {
+  const html = await readFile(new URL('../src/index.html', import.meta.url), 'utf8');
+  for (const id of ['overview', 'evidence', 'demo', 'sample', 'standards', 'boundaries', 'safety']) {
+    assert.match(html, new RegExp(`id=["']${id}["']`));
+  }
+  assert.match(html, /公开静态演示/);
+  assert.match(html, /不连接 Hermes、飞书、小红书/);
+});
