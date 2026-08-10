@@ -21,6 +21,8 @@ python -m http.server 4173 --directory dist
 
 GitHub Actions 会在推送到 `main` 后先执行 `npm run verify`，只有功能测试、白名单构建和隐私扫描都通过时，才上传 `dist/` 并发布到 GitHub Pages。
 
+公开站点：https://sravanthin20-blip.github.io/xiaohongshu-ai-material-agent/
+
 ```powershell
 git push -u origin main
 ```
