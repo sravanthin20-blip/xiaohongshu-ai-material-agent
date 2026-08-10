@@ -4,8 +4,9 @@
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.mjs",
+    "test:security": "python -m unittest tests/test_scan_public_build.py",
     "build": "node scripts/build.mjs",
     "scan": "python scripts/scan-public-build.py dist",
-    "verify": "npm test && npm run build && npm run scan"
+    "verify": "npm test && npm run test:security && npm run build && npm run scan"
   }
 }
