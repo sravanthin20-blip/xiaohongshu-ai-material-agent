@@ -1,0 +1,33 @@
+{
+  "version": "demo-v5",
+  "disclosure": "本页面为公开静态演示，不连接真实 Agent、API 或私有数据。",
+  "demos": [
+    {
+      "id": "demo-001",
+      "keyword": "AI 工作提效",
+      "summary": "demo-001",
+      "steps": ["demo-1", "demo-2", "demo-3", "demo-4"],
+      "metrics": { "demo-1": 4, "demo-2": 12 },
+      "markdownSample": "笔记内容：demo-001\n笔记ID：demo-001",
+      "checks": ["NOTE_RECORD_OK"]
+    },
+    {
+      "id": "demo-002",
+      "keyword": "AI 工作流搭建",
+      "summary": "demo-002",
+      "steps": ["demo-5", "demo-6", "demo-7", "demo-8"],
+      "metrics": { "demo-1": 4, "demo-2": 24 },
+      "markdownSample": "笔记内容：demo-002\n笔记ID：demo-002",
+      "checks": ["NOTE_RECORD_OK"]
+    },
+    {
+      "id": "demo-003",
+      "keyword": "AI 内容获客",
+      "summary": "demo-003",
+      "steps": ["demo-9", "demo-10", "demo-11", "demo-12"],
+      "metrics": { "demo-1": 4, "demo-2": 36 },
+      "markdownSample": "笔记内容：demo-003\n笔记ID：demo-003",
+      "checks": ["NOTE_RECORD_OK"]
+    }
+  ]
+}
