@@ -9,7 +9,7 @@ export function formatMetricLabel({ notes, accounts }) {
 function renderDemo(demo) {
   const steps = document.querySelector('#evidence ol');
   const sample = document.querySelector('#sample code');
-  const status = document.querySelector('#demo > p:last-child');
+  const status = document.querySelector('#demo-status');
 
   steps.replaceChildren(...demo.steps.map((step) => {
     const item = document.createElement('li');
@@ -25,7 +25,7 @@ function renderDemo(demo) {
 }
 
 if (typeof document !== 'undefined') {
-  const status = document.querySelector('#demo > p:last-child');
+  const status = document.querySelector('#demo-status');
 
   fetch('./data/demos.json')
     .then((response) => response.ok ? response.json() : Promise.reject(new Error('demo data unavailable')))
